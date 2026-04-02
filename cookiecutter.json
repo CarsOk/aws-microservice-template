@@ -1,0 +1,5 @@
+{
+  "service_name": "my-service",
+  "runtime": "python3.12",
+  "author": "your-name"
+}
